@@ -56,6 +56,61 @@ Version control, testing, debugging, Docker, and CI/CD fundamentals.
 
 <div align="center">
 
+## Featured Projects
+
+A selection of projects demonstrating frontend engineering, full-stack development, and practical application design.
+
+</div>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### [School Management Dashboard](https://github.com/hjmk74/School)
+
+A full-stack dashboard for managing student records, lectures, academic information, and exam performance.
+
+**Tech:** React · Tailwind CSS · Node.js · Express · MySQL
+
+</td>
+<td width="50%" valign="top">
+
+### [Outdoors — Adventure & Nature Tours](https://github.com/hjmk74/TOURS-OUTDOORS)
+
+A responsive outdoor travel landing page featuring tour discovery, visual storytelling, and an interactive booking enquiry experience.
+
+**Tech:** HTML5 · CSS3 · JavaScript
+
+[Live Demo](https://hjmk74.github.io/TOURS-OUTDOORS/)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [EventEase](https://github.com/hjmk74/EventEase)
+
+An event management application for discovering events, registering attendees, and tracking attendance through a dashboard.
+
+**Tech:** C# · .NET 8 · Blazor
+
+</td>
+<td width="50%" valign="top">
+
+### [Triply — Travel Discovery & Trip Planner](https://github.com/hjmk74/Triply)
+
+A full-stack travel application for exploring destinations, saving favorites, viewing destination details, and organizing trip itineraries.
+
+**Tech:** React · Tailwind CSS · Node.js · Express · MySQL
+
+</td>
+</tr>
+</table>
+
+---
+
+<div align="center">
+
 ## Technical Stack
 
 <table align="center">
