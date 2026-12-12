@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="150" viewBox="0 0 620 150" role="img" aria-labelledby="title desc">
+  <title id="title">Huda Jasim</title>
+  <desc id="desc">Huda Jasim in an elegant pink-purple script on a black background.</desc>
+  <defs>
+    <linearGradient id="ink" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#E879B9"/>
+      <stop offset="0.55" stop-color="#C78BEE"/>
+      <stop offset="1" stop-color="#9B8AFB"/>
+    </linearGradient>
+    <filter id="softGlow" x="-20%" y="-30%" width="140%" height="160%">
+      <feGaussianBlur stdDeviation="2.2" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="620" height="150" fill="#000000"/>
+  <text x="310" y="94" text-anchor="middle"
+        font-family="'Segoe Script','Brush Script MT','URW Chancery L',cursive"
+        font-size="76" font-style="italic" font-weight="600"
+        letter-spacing="-2.2" fill="url(#ink)" filter="url(#softGlow)">Huda Jasim</text>
+  <path d="M190 119 C265 137 367 137 445 116" fill="none"
+        stroke="url(#ink)" stroke-width="2.6" stroke-linecap="round" opacity=".9"/>
+</svg>
