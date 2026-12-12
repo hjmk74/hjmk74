@@ -68,16 +68,18 @@ A selection of projects demonstrating frontend engineering, full-stack developme
 
 ### [School Management Dashboard](https://github.com/hjmk74/School)
 
-A full-stack dashboard for managing student records, lectures, academic information, and exam performance.
+A full-stack school management dashboard for student records, class and lecture information, and academic performance reporting.
 
 **Tech:** React · Tailwind CSS · Node.js · Express · MySQL
+
+[Live Demo](https://school-dashboard-plum-three.vercel.app/)
 
 </td>
 <td width="50%" valign="top">
 
 ### [Outdoors — Adventure & Nature Tours](https://github.com/hjmk74/TOURS-OUTDOORS)
 
-A responsive outdoor travel landing page featuring tour discovery, visual storytelling, and an interactive booking enquiry experience.
+A responsive outdoor travel website featuring tour discovery, nature-led visual storytelling, and an interactive booking enquiry experience.
 
 **Tech:** HTML5 · CSS3 · JavaScript
 
@@ -90,20 +92,14 @@ A responsive outdoor travel landing page featuring tour discovery, visual storyt
 
 ### [EventEase](https://github.com/hjmk74/EventEase)
 
-An event management application for discovering events, registering attendees, and tracking attendance through a dashboard.
+A Blazor event management application for browsing events, registering attendees, and managing guest attendance.
 
 **Tech:** C# · .NET 8 · Blazor
 
-</td>
-<td width="50%" valign="top">
-
-### [Triply — Travel Discovery & Trip Planner](https://github.com/hjmk74/Triply)
-
-A full-stack travel application for exploring destinations, saving favorites, viewing destination details, and organizing trip itineraries.
-
-**Tech:** React · Tailwind CSS · Node.js · Express · MySQL
+<em>Live demo not currently available.</em>
 
 </td>
+
 </tr>
 </table>
 
