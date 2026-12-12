@@ -1,13 +1,10 @@
 <div align="center">
 
-<img src="assets/huda-signature.svg" alt="Huda Jasim" width="390" />
-
-**Software Developer · Frontend & Full-Stack Web Applications**
-
-Building practical web applications and reliable software solutions.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/huda-jasim-5b399a3a7/)
-[![GitHub](https://img.shields.io/badge/GitHub-hjmk74-24292F?style=flat-square&logo=github&logoColor=white)](https://github.com/hjmk74)
+<img
+  src="assets/Huda%20Jasim%20Code%20Badge.png"
+  alt="Huda Jasim"
+  width="850"
+/>
 
 </div>
 
