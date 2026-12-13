@@ -54,6 +54,24 @@ Version control, testing, debugging, Docker, and CI/CD fundamentals.
 
 ---
 
+## Professional Experience
+
+### Freelance Frontend & Full-Stack Developer — Self-employed
+**October 2025 – Present**
+
+Collaborate with clients and a startup team to design and develop websites and web-based solutions across different industries.
+
+- Designed and developed responsive frontend interfaces and websites for individual clients and business needs.
+- Collaborated with a startup company on frontend design and development work for its clients.
+- Delivered web solutions for clients in areas including cosmetics, legal services, and content creation, including work with a writer.
+- Assisted university students with the development and implementation of graduation projects.
+- Expanded from frontend development into full-stack tasks, working with application logic, APIs, and databases.
+- Used React, JavaScript, and Tailwind CSS, with additional project exposure to C#.
+
+**Technologies:** React, JavaScript, Tailwind CSS, HTML5, CSS3, REST APIs, SQL/MySQL, Node.js, Express.js, C#
+
+---
+
 <div align="center">
 
 ## Featured Projects
