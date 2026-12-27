@@ -54,42 +54,6 @@ Version control, testing, debugging, Docker, and CI/CD fundamentals.
 
 
 
-<div align="center">
-
-## Featured Projects
-
-A selection of projects demonstrating frontend engineering, full-stack development, and practical application design.
-
-</div>
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### [School Management Dashboard](https://github.com/hjmk74/School)
-
-A full-stack school management dashboard for student records, class and lecture information, and academic performance reporting.
-
-**Tech:** React · Tailwind CSS · Node.js · Express · MySQL
-
-[Live Demo](https://school-dashboard-plum-three.vercel.app/)
-
-</td>
-<td width="50%" valign="top">
-
-### [Outdoors — Adventure & Nature Tours](https://github.com/hjmk74/TOURS-OUTDOORS)
-
-A responsive outdoor travel website featuring tour discovery, nature-led visual storytelling, and an interactive booking enquiry experience.
-
-**Tech:** HTML5 · CSS3 · JavaScript
-
-[Live Demo](https://hjmk74.github.io/TOURS-OUTDOORS/)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
 ### [EventEase](https://github.com/hjmk74/EventEase)
 
 A Blazor event management application for browsing events, registering attendees, and managing guest attendance.
