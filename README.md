@@ -54,21 +54,6 @@ Version control, testing, debugging, Docker, and CI/CD fundamentals.
 
 
 
-### [EventEase](https://github.com/hjmk74/EventEase)
-
-A Blazor event management application for browsing events, registering attendees, and managing guest attendance.
-
-**Tech:** C# · .NET 8 · Blazor
-
-<em>Live demo not currently available.</em>
-
-</td>
-
-</tr>
-</table>
-
----
-
 <div align="center">
 
 ## Technical Stack
